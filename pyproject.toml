@@ -1,0 +1,12 @@
+[project]
+name = "mhcalc"
+version = "0.1.0"
+description = "Jupyter Notebooks for Monster Hunter related calculation."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.0",
+    "numpy>=2.2.0",
+]
